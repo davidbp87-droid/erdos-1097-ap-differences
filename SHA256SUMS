@@ -1,0 +1,6 @@
+0bcdd1a91d6a0d2eed205a2d9a09f56fb5ef0f87539425e7e60feed2e5ebe89f  ./code/search.py
+1de1f36eebad5aaf387a2c7918c0ce57c58d180858740cc6b789e5479c34ebaa  ./data/witnesses.json
+438e27fa53e6c42678ca53c3ac08d0b5d924d66f61f6730e0e3476de9bbd2050  ./code/verify.py
+55755ea29520f2240ddff1f1da67d2b5aa26112e29cf014adb2a8d6583ffa35a  ./SUBMISSION.md
+61fc6f511acee83c3df9e3a0d99c8a03a2958e9f6f42a0276528a89c21fd911c  ./README.md
+ff6830aeaae82045e7beda8c8647b43bd22fdd91e87008f07f0821dc43c76400  ./logs/verify.log
