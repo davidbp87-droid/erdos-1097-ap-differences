@@ -6,7 +6,7 @@ P(A) is computed by direct enumeration of triples a, a+d, a+2d
 """
 import json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-EXPECTED = {17:32,18:36,19:39,20:42,21:46,22:50,23:53,24:57,25:60,26:64,27:68,28:72,29:76,30:79}
+EXPECTED = {17:32,18:36,19:39,20:43,21:47,22:50,23:53,24:57,25:61,26:65,27:69,28:73,29:77,30:81}
 def P(A):
     S=set(A); out=set()
     for a in A:

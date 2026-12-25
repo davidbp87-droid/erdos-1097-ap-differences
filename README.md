@@ -16,27 +16,30 @@ Explicit sets (data/witnesses.json) giving
 | 17 | M_17 ≥ 32 | 31 ≤ M_17 ≤ 34 |
 | 18 | M_18 ≥ 36 | 34 ≤ M_18 ≤ 40 |
 | 19 | M_19 ≥ 39 | 38 ≤ M_19 ≤ 47 |
-| 20 | M_20 ≥ 42 | 41 ≤ M_20 ≤ 55 |
-| 21 | M_21 ≥ 46 | — |
+| 20 | M_20 ≥ 43 | 41 ≤ M_20 ≤ 55 |
+| 21 | M_21 ≥ 47 | — |
 | 22 | M_22 ≥ 50 | — |
 | 23 | M_23 ≥ 53 | — |
 | 24 | M_24 ≥ 57 | — |
-| 25 | M_25 ≥ 60 | — |
-| 26 | M_26 ≥ 64 | — |
-| 27 | M_27 ≥ 68 | — |
-| 28 | M_28 ≥ 72 | — |
-| 29 | M_29 ≥ 76 | — |
-| 30 | M_30 ≥ 79 | — |
+| 25 | M_25 ≥ 61 | — |
+| 26 | M_26 ≥ 65 | — |
+| 27 | M_27 ≥ 69 | — |
+| 28 | M_28 ≥ 73 | — |
+| 29 | M_29 ≥ 77 | — |
+| 30 | M_30 ≥ 81 | — |
 
 So the intervals narrow to 32 ≤ M_17 ≤ 34, 36 ≤ M_18 ≤ 40,
-39 ≤ M_19 ≤ 47, 42 ≤ M_20 ≤ 55 (upper bounds are those of the cited
+39 ≤ M_19 ≤ 47, 43 ≤ M_20 ≤ 55 (upper bounds are those of the cited
 December 2026 submission, not reproved here). No exact value is claimed
 for n ≥ 17, the asymptotic question is untouched, and no prize is claimed
 (none is recorded for this problem in the sources checked).
 
 Witnesses: n=17: {11,53,75,79,83,95,96,97,105,111,113,115,126,139,147,155,199};
 n=18: {65,109,117,125,138,149,151,153,159,160,167,168,169,181,185,189,211,253};
-n=19..30 are nested extensions of the n=18 set (see data/witnesses.json).
+n=19 is an extension of the n=18 set; the n=20 witness
+{0,84,128,136,144,157,168,170,172,186,187,188,200,204,208,230,256,272,288,376}
+was found by a parallel search in the same project on 2026-12-25 and
+n=21..30 are nested greedy extensions of it (see data/witnesses.json).
 
 ## Method
 Simulated annealing (single-point replacements, midpoint-pair scoring)
